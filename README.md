@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="profile-assets/bysrkn-security.png" width="100%" alt="Serkan Yildirim — Senior Cybersecurity Professional | Vulnerability Management · Incident Response · Cloud Security">
+  <img src="profile-assets/bysrkn-security.png" width="100%" alt="Serkan Yildirim — Vulnerability Analyst | Incident Response">
 </p>
 
-I'm a Senior Cybersecurity Professional specializing in vulnerability management, incident response, and risk-based remediation across enterprise and cloud environments. My work extends into AWS solutions architecture, security automation, and engineering tools that support security operations.
+
 
 ## Featured Portfolio
 
@@ -13,7 +13,7 @@ I designed and tested five connected AWS systems for a fictional IT service prov
 <p align="center">
   <a href="https://aws.bysrkn.com/"><strong>Explore Portfolio ↗</strong></a>
   &nbsp;&nbsp; · &nbsp;&nbsp;
-  <a href="https://www.youtube.com/watch?v=NU-DFlgCKFo"><strong>Watch Presentation ↗</strong></a>
+  <a href="https://www.youtube.com/watch?v=NU-DFlgCKFo"><strong>Video Presentation ↗</strong></a>
 </p>
 
 ## Security Projects
